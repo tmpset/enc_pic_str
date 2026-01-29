@@ -1,0 +1,32 @@
+# Build directories
+build/
+**/build/
+
+# Binaries
+*.exe
+*.bin
+*.o
+*.obj
+
+# Go binaries
+obfuscator/enc_pic_str
+
+# IDE/Editor files
+compile_commands.json
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.map
+
+# Obfuscated output
+**/obfuscated.c
